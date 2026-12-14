@@ -1,0 +1,10 @@
+glamira:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: glamira-analytics-513516
+      dataset: staging
+      location: asia-southeast1
+      threads: 4

@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: glamira-analytics-513516
+    schema: raw
+    tables:
+      - name: summary
+      - name: products
+      - name: ip_locations

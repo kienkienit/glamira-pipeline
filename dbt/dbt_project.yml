@@ -1,0 +1,30 @@
+name: glamira
+version: "1.0.0"
+config-version: 2
+profile: glamira
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  glamira:
+    staging:
+      +schema: staging
+      +materialized: view
+    mart:
+      +schema: mart
+      +materialized: table
+
+seeds:
+  glamira:
+    +schema: staging
+    exchange_rates:
+      +column_types:
+        currency_code: string
+        rate_date: date
+        exchange_rate_usd: numeric
